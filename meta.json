@@ -1,0 +1,24 @@
+{
+ "id": "w001",
+ "repo": "kokotsubun-kinbun",
+ "repository": "https://github.com/boku-kai/kokotsubun-kinbun",
+ "title": "甲骨文・金文",
+ "writer": "",
+ "script": "古文字",
+ "era": "殷・周",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [],
+ "card": {
+  "file": "card.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Shang_Inscribed_Ox_Bone_(9830574766).jpg",
+  "license": "CC0",
+  "artist": "Gary Lee Todd",
+  "credit": "Wikimedia Commons"
+ }
+}
